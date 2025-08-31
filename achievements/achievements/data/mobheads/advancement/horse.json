@@ -1,87 +1,74 @@
 {
   "display": {
     "description": {
-      "text": "Obtain all water creatures heads",
+      "text": "Obtain all horse heads",
       "color": "white"
     },
     "title": {
-      "text": "Legendary Poseidon",
+      "text": "Legend Cowboy",
       "color": "white"
     },
     "icon": {
-      "item": "trident",
+      "id": "saddle",
       "tag": 0
     },
     "frame": "challenge"
   },
   "criteria": {
-    "cod": {
+    "skeleton_horse": {
       "trigger": "minecraft:impossible"
     },
-    "dolphin": {
+    "white_horse": {
       "trigger": "minecraft:impossible"
     },
-    "drowned": {
+    "gray_horse": {
       "trigger": "minecraft:impossible"
     },
-    "elder_guardian": {
+    "dark_brown_horse": {
       "trigger": "minecraft:impossible"
     },
-    "guardian": {
+    "creamy_horse": {
       "trigger": "minecraft:impossible"
     },
-    "pufferfish": {
+    "chestnut_horse": {
       "trigger": "minecraft:impossible"
     },
-    "salmon": {
+    "brown_horse": {
       "trigger": "minecraft:impossible"
     },
-    "squid": {
-      "trigger": "minecraft:impossible"
-    },
-    "tropical_fish": {
-      "trigger": "minecraft:impossible"
-    },
-    "turtle": {
+    "black_horse": {
       "trigger": "minecraft:impossible"
     }
   },
-  "rewards": {
-  },
+  "rewards": {},
   "requirements": [
     [
-      "cod"
+      "skeleton_horse"
     ],
     [
-      "dolphin"
+      "white_horse"
     ],
     [
-      "drowned"
+      "gray_horse"
     ],
     [
-      "elder_guardian"
+      "dark_brown_horse"
     ],
     [
-      "guardian"
+      "creamy_horse"
     ],
     [
-      "pufferfish"
+      "chestnut_horse"
     ],
     [
-      "salmon"
+      "brown_horse"
     ],
     [
-      "squid"
-    ],
-    [
-      "tropical_fish"
-    ],
-    [
-      "turtle"
+      "black_horse"
     ]
   ],
-  "filename": 21,
+  "filename": 12,
   "parent-count": 3,
-  "parent-type": "child",
-  "parent": "mobheads:ocean_monument"
+  "parent-type": "parent",
+  "parent": "mobheads:firstmobhead"
 }

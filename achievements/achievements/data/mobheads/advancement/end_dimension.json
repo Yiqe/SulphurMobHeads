@@ -1,49 +1,49 @@
 {
   "display": {
     "description": {
-      "text": "Obtain all llama heads",
+      "text": "Obtain all end dimension mob heads",
       "color": "white"
     },
     "title": {
-      "text": "Watch out! They spit!",
+      "text": "End dimension conquered!",
       "color": "white"
     },
     "icon": {
-      "item": "water_bucket",
+      "id": "end_stone",
       "tag": 0
     },
     "frame": "challenge"
   },
   "criteria": {
-    "white_llama": {
+    "enderman": {
       "trigger": "minecraft:impossible"
     },
-    "gray_llama": {
+    "endermite": {
       "trigger": "minecraft:impossible"
     },
-    "creamy_llama": {
+    "ender_dragon": {
       "trigger": "minecraft:impossible"
     },
-    "brown_llama": {
+    "shulker": {
       "trigger": "minecraft:impossible"
     }
   },
   "rewards": {},
   "requirements": [
     [
-      "white_llama"
+      "enderman"
     ],
     [
-      "gray_llama"
+      "endermite"
     ],
     [
-      "creamy_llama"
+      "ender_dragon"
     ],
     [
-      "brown_llama"
+      "shulker"
     ]
   ],
-  "filename": 13,
+  "filename": 9,
   "parent-count": 3,
   "parent-type": "parent",
   "parent": "mobheads:firstmobhead"

@@ -1,49 +1,49 @@
 {
   "display": {
     "description": {
-      "text": "Obtain all end dimension mob heads",
+      "text": "Obtain all wither heads",
       "color": "white"
     },
     "title": {
-      "text": "End dimension conquered!",
+      "text": "I thought it only had 3 heads?",
       "color": "white"
     },
     "icon": {
-      "item": "end_stone",
+      "id": "nether_star",
       "tag": 0
     },
     "frame": "challenge"
   },
   "criteria": {
-    "enderman": {
+    "wither_1": {
       "trigger": "minecraft:impossible"
     },
-    "endermite": {
+    "wither_2": {
       "trigger": "minecraft:impossible"
     },
-    "ender_dragon": {
+    "invulnerable_wither_2": {
       "trigger": "minecraft:impossible"
     },
-    "shulker": {
+    "invulnerable_wither_1": {
       "trigger": "minecraft:impossible"
     }
   },
   "rewards": {},
   "requirements": [
     [
-      "enderman"
+      "wither_1"
     ],
     [
-      "endermite"
+      "wither_2"
     ],
     [
-      "ender_dragon"
+      "invulnerable_wither_2"
     ],
     [
-      "shulker"
+      "invulnerable_wither_1"
     ]
   ],
-  "filename": 9,
+  "filename": 18,
   "parent-count": 3,
   "parent-type": "parent",
   "parent": "mobheads:firstmobhead"

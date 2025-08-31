@@ -75,8 +75,7 @@ public class EntityDeathListener
 
 			boolean alreadyThere = false;
 			for (ItemStack is : event.getDrops()) {
-				if (is != null && is.getType() == skull.getType()) ;
-				{
+				if (is != null && is.getType() == skull.getType()) {
 					alreadyThere = true;
 					break;
 				}
@@ -191,7 +190,7 @@ public class EntityDeathListener
 		MobMeta mobmeta = ConfigController.getRandomConfigMobMeta(mobName, false);
 
 		if (!forceDrop) {
-			int lootingValue = killer.getInventory().getItemInMainHand().getEnchantmentLevel(Enchantment.LOOT_BONUS_MOBS);
+			int lootingValue = killer.getInventory().getItemInMainHand().getEnchantmentLevel(Enchantment.LOOTING);
 			double dropBonus = mobmeta.getDropBonus();
 			double dropChance = mobmeta.getDropChance();
 
@@ -226,7 +225,7 @@ public class EntityDeathListener
 			return null;
 		}
 
-		int lootingValue = killer.getInventory().getItemInMainHand().getEnchantmentLevel(Enchantment.LOOT_BONUS_MOBS);
+		int lootingValue = killer.getInventory().getItemInMainHand().getEnchantmentLevel(Enchantment.LOOTING);
 		double dropChance = ConfigController.getDropChancePlayer(lootingValue);
 
 		if (willDrop(dropChance)) {

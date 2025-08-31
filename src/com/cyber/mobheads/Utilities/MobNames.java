@@ -1,36 +1,22 @@
 package com.cyber.mobheads.Utilities;
 
-import org.bukkit.entity.Axolotl;
-import org.bukkit.entity.Cat;
-import org.bukkit.entity.Creeper;
-import org.bukkit.entity.Entity;
-import org.bukkit.entity.Fox;
-import org.bukkit.entity.Frog;
-import org.bukkit.entity.Goat;
-import org.bukkit.entity.Horse;
-import org.bukkit.entity.Llama;
-import org.bukkit.entity.MushroomCow;
-import org.bukkit.entity.Panda;
-import org.bukkit.entity.Parrot;
-import org.bukkit.entity.Rabbit;
-import org.bukkit.entity.Sheep;
-import org.bukkit.entity.TraderLlama;
-import org.bukkit.entity.Villager;
+import org.bukkit.Material;
+import org.bukkit.entity.*;
 import org.bukkit.entity.Villager.Profession;
-import org.bukkit.entity.Wolf;
-import org.bukkit.entity.ZombieVillager;
-
+import org.bukkit.Registry;
+import org.bukkit.NamespacedKey;
 
 public enum MobNames {
+	Allay,
+	Armadillo,
 	Bat,
-	Camel,
-	Sniffer,
+	Bee,
 	Blaze,
+	Bogged,
+	Breeze,
+	Camel,
 	Cave_Spider,
-	Chicken,
-	Cow,
-	Creeper,
-	Charged_Creeper,
+	Creaking,
 	Dolphin,
 	Donkey,
 	Drowned,
@@ -40,7 +26,182 @@ public enum MobNames {
 	Ender_Dragon,
 	Evoker,
 	Ghast,
+	Giant,
+	Glow_Squid,
 	Guardian,
+	Happy_Ghast,
+	Hoglin,
+	Husk,
+	Illusioner,
+	Iron_Golem,
+	Magma_Cube,
+	Mooshroom,
+	Mooshroom_Brown,
+	Mule,
+	Ocelot,
+	Phantom,
+	Piglin,
+	Piglin_Brute,
+	Pillager,
+	Polar_Bear,
+	Ravager,
+	Shulker,
+	Silverfish,
+	Skeleton,
+	Slime,
+	Sniffer,
+	Spider,
+	Squid,
+	Stray,
+	Hot_Strider,
+    Cold_Strider,
+	Tadpole,
+	Turtle,
+	Vex,
+	Vindicator,
+	Wandering_Trader,
+	Warden,
+	Witch,
+	Wither,
+	Wither_Skeleton,
+	Zoglin,
+	Zombie,
+	Zombie_Pigman,
+
+	//zombie villager types
+	Zombie_Villager,
+	Zombie_Armorer_Villager,
+	Zombie_Butcher_Villager,
+	Zombie_Cartographer_Villager,
+	Zombie_Cleric_Villager,
+	Zombie_Farmer_Villager,
+	Zombie_Fisherman_Villager,
+	Zombie_Fletcher_Villager,
+	Zombie_Leatherworker_Villager,
+	Zombie_Librarian_Villager,
+	Zombie_Mason_Villager,
+	Zombie_Nitwit_Villager,
+	Zombie_Shepherd_Villager,
+	Zombie_Toolsmith_Villager,
+	Zombie_Weaponsmith_Villager,
+
+	//villager types
+	Villager,
+	Villager_Armorer,
+	Villager_Butcher,
+	Villager_Cartographer,
+	Villager_Cleric,
+	Villager_Farmer,
+	Villager_Fisherman,
+	Villager_Fletcher,
+	Villager_Leatherworker,
+	Villager_Librarian,
+	Villager_Mason,
+	Villager_Nitwit,
+	Villager_Shepherd,
+	Villager_Toolsmith,
+	Villager_Weaponsmith,
+
+	//goat types
+	Goat,
+	Screaming_Goat,
+
+	//snow_golem types
+	Snow_Golem,
+	Derpy_Snow_Golem,
+
+	//creeper types
+	Creeper,
+	Charged_Creeper,
+
+	//cow types
+	Cow,
+	Temperate_Cow,
+	Cold_Cow,
+	Warm_Cow,
+
+	//chicken types
+	Chicken,
+	Temperate_Chicken,
+	Cold_Chicken,
+	Warm_Chicken,
+
+	//wolf types
+	Wild_Wolf,
+	Tamed_Wolf,
+	Tamed_Ashen_Wolf,
+	Tamed_Black_Wolf,
+	Tamed_Chestnut_Wolf,
+	Tamed_Pale_Wolf,
+	Tamed_Rusty_Wolf,
+	Tamed_Snowy_Wolf,
+	Tamed_Spotted_Wolf,
+	Tamed_Striped_Wolf,
+	Tamed_Woods_Wolf,
+	Wild_Ashen_Wolf,
+	Wild_Black_Wolf,
+	Wild_Chestnut_Wolf,
+	Wild_Pale_Wolf,
+	Wild_Rusty_Wolf,
+	Wild_Snowy_Wolf,
+	Wild_Spotted_Wolf,
+	Wild_Striped_Wolf,
+	Wild_Woods_Wolf,
+
+	//pig types
+	Pig,
+	Temperate_Pig,
+	Cold_Pig,
+	Warm_Pig,
+
+	//frog types
+	Frog,
+	Temperate_Frog,
+	Cold_Frog,
+	Warm_Frog,
+	
+	//axolotl types
+	Axolotl,
+	Blue_Axolotl,
+	Cyan_Axolotl,
+	Gold_Axolotl,
+	Lucy_Axolotl,
+	Wild_Axolotl,
+
+	//llama types
+	Brown_Llama,
+	Creamy_Llama,
+	Gray_Llama,
+	White_Llama,
+	Brown_Llama_Trader,
+	Creamy_Llama_Trader,
+	Gray_Llama_Trader,
+	White_Llama_Trader,
+
+	//rabbit types
+	Black_Rabbit,
+	Black_and_White_Rabbit,
+	Brown_Rabbit,
+	Gold_Rabbit,
+	Salt_and_Pepper_Rabbit,
+	The_Killer_Bunny,
+	Toast_Rabbit,
+	White_Rabbit,
+	
+	//fish types
+	Tropical_Fish,
+	Cod,
+	Salmon,
+	Pufferfish,
+
+	//parrot types
+	Blue_Parrot,
+	Cyan_Parrot,
+	Gray_Parrot,
+	Green_Parrot,
+	Red_Parrot,
+	
+	//horse types
 	Black_Horse,
 	Brown_Horse,
 	Chestnut_Horse,
@@ -50,37 +211,8 @@ public enum MobNames {
 	White_Horse,
 	Skeleton_Horse,
 	Zombie_Horse,
-	Husk,
-	Illusioner,
-	Iron_Golem,
-	Brown_Llama,
-	Creamy_Llama,
-	Gray_Llama,
-	White_Llama,
-	Brown_Llama_Trader,
-	Creamy_Llama_Trader,
-	Gray_Llama_Trader,
-	White_Llama_Trader,
-	Magma_Cube,
-	Mooshroom,
-	Mule,
-	Ocelot,
-	Blue_Parrot,
-	Cyan_Parrot,
-	Gray_Parrot,
-	Green_Parrot,
-	Red_Parrot,
-	Phantom,
-	Pig,
-	Polar_Bear,
-	Black_Rabbit,
-	Black_and_White_Rabbit,
-	Brown_Rabbit,
-	Gold_Rabbit,
-	Salt_and_Pepper_Rabbit,
-	The_Killer_Bunny,
-	Toast_Rabbit,
-	White_Rabbit,
+
+	//sheep types
 	Black_Sheep,
 	Blue_Sheep,
 	Brown_Sheep,
@@ -98,93 +230,8 @@ public enum MobNames {
 	Light_Gray_Sheep,
 	White_Sheep,
 	Yellow_Sheep,
-	Shulker,
-	Silverfish,
-	Skeleton,
-	Slime,
-	Snow_Golem,
-	Spider,
-	Squid,
-	Stray,
-	Turtle,
-	Vex,
-	Vindicator,
-	Witch,
-	Wither,
-	Wither_Skeleton,
-	Zombie,
-	Zombie_Pigman,
-	Armadillo,
-	Bogged,
-	Breeze,
 	
-	Zombie_Butcher_Villager,
-	Zombie_Cleric_Villager,
-	Zombie_Farmer_Villager,
-	Zombie_Librarian_Villager,
-	Zombie_Nitwit_Villager,
-	Zombie_Smith_Villager,
-	/* From here the missing zombie villager professions */
-	Zombie_Armorer_Villager,
-	Zombie_Cartographer_Villager,
-	Zombie_Fisherman_Villager,
-	Zombie_Fletcher_Villager,
-	Zombie_Leatherworker_Villager,
-	Zombie_Mason_Villager,
-	Zombie_Shepherd_Villager,
-	Zombie_Weaponsmith_Villager,
-	Zombie_Villager,
-
-	Bee,
-
-	/* 1.17 Mobs */
-	Goat,
-	Screaming_Goat,
-	Lucy_Axolotl,
-	Wild_Axolotl,
-	Gold_Axolotl,
-	Cyan_Axolotl,
-	Blue_Axolotl,
-	Glow_Squid,
-	/* 1.17 Mobs */
-	
-	Warden,
-	Allay,
-	Tadpole,
-	/*
-	 * Frogs
-	 */
-	Temperate_Frog,
-	Warm_Frog,
-	Cold_Frog,
-
-	Villager,
-	Villager_Armorer,
-	Villager_Butcher,
-	Villager_Cartographer,
-	Villager_Cleric,
-	Villager_Farmer,
-	Villager_Fisherman,
-	Villager_Fletcher,
-	Villager_Librarian,
-	Villager_Shepherd,
-	Villager_Weaponsmith,
-	/* From here the missing villager professions */
-	Villager_Nitwit,
-	Villager_Leatherworker,
-	Villager_Mason,
-	Villager_Toolsmith,
-
-	Tropical_Fish,
-	Cod,
-	Salmon,
-	Pufferfish,
-
-	Wandering_Trader,
-	Pillager,
-	Ravager,
-	Mooshroom_Brown,
-
+	//panda types
 	Panda_Normal,
 	Panda_Aggressive,
 	Panda_Lazy,
@@ -193,6 +240,7 @@ public enum MobNames {
 	Panda_Playful,
 	Panda_Weak,
 
+	//fox types
 	Fox_Normal,
 	Fox_Snow,
 
@@ -201,6 +249,7 @@ public enum MobNames {
 	Ginger_Cat,
 	Siamese_Cat,
 
+	//cat types
 	Cat_AllBack,
 	Cat_Black,
 	Cat_British_ShortHair,
@@ -212,68 +261,36 @@ public enum MobNames {
 	Cat_Siamese,
 	Cat_Tabby,
 	Cat_White,
-	
-	/*
-	 * Wolf Types
-	 */
-    Ashen_Wolf,
-    Black_Wolf,
-    Chestnut_Wolf,
-    Default_Wolf,
-    Pale_Wolf,
-    Rusty_Wolf,
-    Snowy_Wolf,
-    Spotted_Wolf,
-    Striped_Wolf,
-    Woods_Wolf,
-	Wild_Wolf,
-	Tamed_Wolf,
-	
-	
-	Hoglin,
-	Zoglin,
-	Piglin,
-	Piglin_Brute,
-	Giant,
-	Strider;
+	;
 
 
 	public static MobNames getName(Entity entity) {
-		if(entity.getType().name().equalsIgnoreCase("ZOMBIFIED_PIGLIN")) {
+		if(entity.getType().name().equals("PIG_ZOMBIE"))
 			return Zombie_Pigman;
-		}
-		if (entity.getType().name().equalsIgnoreCase("ARMADILLO")) {
-			return Armadillo;
-		}
-		if (entity.getType().name().equalsIgnoreCase("BOGGED")) {
-			return Bogged;
-		}
-		
+
 		switch (entity.getType()) {
+			case ARMADILLO:
+				return Armadillo;
 			case BAT:
 				return Bat;
-			case CAMEL:
-				return Camel;
-			case SNIFFER:
-				return Sniffer;
-			case WARDEN:
-				return Warden;
-			case ALLAY:
-				return Allay;
-			case TADPOLE:
-				return Tadpole;
-			case FROG:
-				return getFrogName((Frog) entity);
 			case BLAZE:
 				return Blaze;
+			case BOGGED:
+				return Bogged;
+			case BREEZE:
+				return Breeze;
 			case OCELOT:
 				return Ocelot;
+			case CAMEL:
+				return Camel;
 			case CAVE_SPIDER:
 				return Cave_Spider;
 			case CHICKEN:
-				return Chicken;
+				return getChickenName((Chicken) entity);
 			case COW:
-				return Cow;
+				return getCowName((Cow) entity);
+			case CREAKING:
+				return Creaking;
 			case CREEPER:
 				return getCreeperName((Creeper) entity);
 			case DOLPHIN:
@@ -298,6 +315,8 @@ public enum MobNames {
 				return Giant;
 			case GUARDIAN:
 				return Guardian;
+			case HAPPY_GHAST:
+				return Happy_Ghast;
 			case HORSE:
 				return getHorseName((Horse) entity);
 			case ZOMBIE_HORSE:
@@ -325,7 +344,7 @@ public enum MobNames {
 			case PHANTOM:
 				return Phantom;
 			case PIG:
-				return Pig;
+				return getPigName((Pig) entity);
 			case POLAR_BEAR:
 				return Polar_Bear;
 			case RABBIT:
@@ -340,18 +359,14 @@ public enum MobNames {
 				return Skeleton;
 			case SLIME:
 				return Slime;
+			case SNIFFER:
+				return Sniffer;
 			case SNOW_GOLEM:
-				return Snow_Golem;
+				return getSnowGolemName((Snowman) entity);
 			case SPIDER:
 				return Spider;
 			case SQUID:
 				return Squid;
-			case GLOW_SQUID:
-				return Glow_Squid;
-			case AXOLOTL:
-				return getAxolotlName((Axolotl)entity);
-			case GOAT:
-				return getGoatName((Goat)entity);
 			case STRAY:
 				return Stray;
 			case TURTLE:
@@ -405,67 +420,30 @@ public enum MobNames {
 			case PIGLIN_BRUTE:
 				return Piglin_Brute;
 			case STRIDER:
-				return Strider;
+				return getStriderName((Strider) entity);
 			case ZOGLIN:
 				return Zoglin;
 			case HOGLIN:
 				return Hoglin;
-			case BREEZE:
-				return Breeze;
-		default:
-			break;
+			case ALLAY:
+				return Allay;
+			case WARDEN:
+				return Warden;
+			case FROG:
+				return getFrogName((Frog) entity);
+			case TADPOLE:
+				return Tadpole;
+			case GLOW_SQUID:
+				return Glow_Squid;
+			case AXOLOTL:
+				return getAxolotlName((Axolotl) entity);
+			case GOAT:
+				return getGoatName((Goat) entity);
 		}
 		return null;
 	}
 
-	private static MobNames getGoatName(final Goat goat) {
-		if (goat.isScreaming()) {
-			return MobNames.Screaming_Goat;
-		}
-		return MobNames.Goat;
-	}
-
-
-	
-	private static MobNames getAxolotlName(final Axolotl axolotl) {
-		switch (axolotl.getVariant()) {
-			case BLUE: {
-				return MobNames.Blue_Axolotl;
-			}
-			case WILD: {
-				return MobNames.Wild_Axolotl;
-			}
-			case GOLD: {
-				return MobNames.Gold_Axolotl;
-			}
-			case CYAN: {
-				return MobNames.Cyan_Axolotl;
-			}
-			case LUCY: {
-				return MobNames.Lucy_Axolotl;
-			}
-			default: {
-				return null;
-			}
-		}
-	}
-
-	private static MobNames getFrogName(final Frog frog) {
-		if (frog.getVariant().equals(Frog.Variant.COLD)) {
-			return MobNames.Cold_Frog;
-		}
-		if (frog.getVariant().equals(Frog.Variant.TEMPERATE)) {
-			return MobNames.Temperate_Frog;
-		}
-		if (frog.getVariant().equals(Frog.Variant.WARM)) {
-			return MobNames.Warm_Frog;
-		}
-
-		return MobNames.Temperate_Frog;
-	}
-
 	private static MobNames getCatName(Cat ocelot) {
-
 		if (ocelot.getCatType() == null) {
 			return null;
 		}
@@ -506,15 +484,12 @@ public enum MobNames {
 		return null;
 
 	}
+	private static MobNames getFoxName(Fox fox) {
 
-	
-	
-	private static MobNames getFoxName(Fox ocelot) {
-
-		if (ocelot.getFoxType() == null) {
+		if (fox.getFoxType() == null) {
 			return null;
 		}
-		switch (ocelot.getFoxType()) {
+		switch (fox.getFoxType()) {
 			case RED:
 				return Fox_Normal;
 			case SNOW:
@@ -523,7 +498,111 @@ public enum MobNames {
 		return null;
 
 	}
+	private static MobNames getCowName(Cow cow) {
+		// Get the NamespacedKey of the cow's variant
+		final NamespacedKey cowVariantKey = cow.getVariant().getKey();
 
+		// Define the NamespacedKeys for comparison
+		final NamespacedKey coldKey = new NamespacedKey("minecraft", "cold");
+		final NamespacedKey temperateKey = new NamespacedKey("minecraft", "temperate");
+		final NamespacedKey warmKey = new NamespacedKey("minecraft", "warm");
+
+		// Get the variants from the registry using their NamespacedKeys and compare
+        if (cowVariantKey.equals(new NamespacedKey("minecraft", "cold"))) {
+            return MobNames.Cold_Cow;
+        }
+        if (cowVariantKey.equals(new NamespacedKey("minecraft", "temperate"))) {
+            return MobNames.Temperate_Cow;
+        }
+        if (cowVariantKey.equals(new NamespacedKey("minecraft", "warm"))) {
+            return MobNames.Warm_Cow;
+        }
+		return MobNames.Temperate_Cow;
+	}
+	private static MobNames getChickenName(Chicken chicken) {
+		// Get the NamespacedKey of the chicken's variant
+		final NamespacedKey chickenVariantKey = chicken.getVariant().getKey();
+
+		// Define the NamespacedKeys for comparison
+		final NamespacedKey coldKey = new NamespacedKey("minecraft", "cold");
+		final NamespacedKey temperateKey = new NamespacedKey("minecraft", "temperate");
+		final NamespacedKey warmKey = new NamespacedKey("minecraft", "warm");
+
+		// Get the variants from the registry using their NamespacedKeys and compare
+        if (chickenVariantKey.equals(new NamespacedKey("minecraft", "cold"))) {
+            return MobNames.Cold_Chicken;
+        }
+        if (chickenVariantKey.equals(new NamespacedKey("minecraft", "temperate"))) {
+            return MobNames.Temperate_Chicken;
+        }
+        if (chickenVariantKey.equals(new NamespacedKey("minecraft", "warm"))) {
+            return MobNames.Warm_Chicken;
+        }
+        return MobNames.Temperate_Chicken;
+    }
+	private static MobNames getPigName(Pig pig) {
+		// Get the NamespacedKey of the pig's variant using the getKey() method
+		final NamespacedKey pigVariantKey = pig.getVariant().getKey();
+
+		// Define the NamespacedKeys for comparison
+		final NamespacedKey coldKey = new NamespacedKey("minecraft", "cold");
+		final NamespacedKey temperateKey = new NamespacedKey("minecraft", "temperate");
+		final NamespacedKey warmKey = new NamespacedKey("minecraft", "warm");
+
+		// Get the variants from the registry using their NamespacedKeys and compare
+        if (pigVariantKey.equals(new NamespacedKey("minecraft", "cold"))) {
+            return MobNames.Cold_Pig;
+        }
+        if (pigVariantKey.equals(new NamespacedKey("minecraft", "temperate"))) {
+            return MobNames.Temperate_Pig;
+        }
+        if (pigVariantKey.equals(new NamespacedKey("minecraft", "warm"))) {
+            return MobNames.Warm_Pig;
+        }
+        return MobNames.Temperate_Pig;
+	}
+	private static MobNames getFrogName(Frog frog) {
+		// Get the NamespacedKey of the frog's variant using the getKey() method
+		final NamespacedKey frogVariantKey = frog.getVariant().getKey();
+
+		// Define the NamespacedKeys for comparison
+		final NamespacedKey coldKey = new NamespacedKey("minecraft", "cold");
+		final NamespacedKey temperateKey = new NamespacedKey("minecraft", "temperate");
+		final NamespacedKey warmKey = new NamespacedKey("minecraft", "warm");
+
+		// Get the variants from the registry using their NamespacedKeys and compare
+		if (frogVariantKey.equals(Registry.FROG_VARIANT.get(coldKey).getKey())) {
+			return MobNames.Cold_Frog;
+		}
+		if (frogVariantKey.equals(Registry.FROG_VARIANT.get(temperateKey).getKey())) {
+			return MobNames.Temperate_Frog;
+		}
+		if (frogVariantKey.equals(Registry.FROG_VARIANT.get(warmKey).getKey())) {
+			return MobNames.Warm_Frog;
+		}
+		return MobNames.Temperate_Frog;
+	}
+
+	private static MobNames getAxolotlName(Axolotl axolotl) {
+		if (axolotl.getVariant() == null) {
+                System.out.println("Warning: Axolotl variant is null!");
+                return null;
+		}
+		switch (axolotl.getVariant()) {
+			case BLUE:
+				return Blue_Axolotl;
+			case CYAN:
+				return Cyan_Axolotl;
+			case GOLD:
+				return Gold_Axolotl;
+			case LUCY:
+				return Lucy_Axolotl;
+			case WILD:
+				return Wild_Axolotl;
+		}
+        System.out.println("Warning: Unrecognized Axolotl variant: " + axolotl.getVariant());
+		return null;
+	}
 
 	private static MobNames getMooshroomName(MushroomCow mooshroom) {
 		if (mooshroom.getVariant() == MushroomCow.Variant.BROWN) {
@@ -538,6 +617,27 @@ public enum MobNames {
 			return Charged_Creeper;
 		}
 		return Creeper;
+	}
+
+	private static MobNames getGoatName(Goat goat) {
+		if (goat.isScreaming()) {
+			return Screaming_Goat;
+		}
+		return Goat;
+	}
+
+    private static MobNames getStriderName(Strider strider) {
+        if (strider.isShivering()) {
+            return Cold_Strider;
+        }
+        return Hot_Strider;
+    }
+
+	private static MobNames getSnowGolemName(Snowman snowgolem) {
+		if (snowgolem.isDerp()) {
+			return Derpy_Snow_Golem;
+		}
+		return Snow_Golem;
 	}
 
 	private static MobNames getHorseName(Horse horse) {
@@ -593,7 +693,6 @@ public enum MobNames {
 			case WHITE:
 				return White_Llama_Trader;
 		}
-		
 		return null;
 	}
 
@@ -642,11 +741,11 @@ public enum MobNames {
 		return null;
 	}
 
-	private static MobNames getPandaName(Panda panda) {
-		if (panda.getMainGene() == null) {
+	private static MobNames getPandaName(Panda rabbit) {
+		if (rabbit.getMainGene() == null) {
 			return null;
 		}
-		switch (panda.getMainGene()) {
+		switch (rabbit.getMainGene()) {
 			case LAZY:
 				return Panda_Lazy;
 			case WEAK:
@@ -709,76 +808,101 @@ public enum MobNames {
 		return null;
 	}
 
-	/*
-	 * TODO test wolf variants
-	 */
-	private static MobNames getWolfName(Wolf w) {
-		
-	
-		if (w.getVariant().equals(Wolf.Variant.ASHEN)) {
-			return Ashen_Wolf;
-		}
-		if (w.getVariant().equals(Wolf.Variant.BLACK)) {
-			return Black_Wolf;
-		}
-		if (w.getVariant().equals(Wolf.Variant.CHESTNUT)) {
-			return Chestnut_Wolf;
-		}
-		if (w.getVariant().equals(Wolf.Variant.PALE)) {
-			return Pale_Wolf;
-		}
-		if (w.getVariant().equals(Wolf.Variant.RUSTY)) {
-			return Rusty_Wolf;
-		}
-		if (w.getVariant().equals(Wolf.Variant.SNOWY)) {
-			return Snowy_Wolf;
-		}
-		if (w.getVariant().equals(Wolf.Variant.SPOTTED)) {
-			return Spotted_Wolf;
-		}
-		if (w.getVariant().equals(Wolf.Variant.STRIPED)) {
-			return Striped_Wolf;
-		}
-		if (w.getVariant().equals(Wolf.Variant.WOODS)) {
-			return Woods_Wolf;
-		}
-		return Default_Wolf;
-		
-		
-		/*
+	private static MobNames getWolfName(Wolf wolf) {
+		// Get the NamespacedKey of the wolf's variant
+		final NamespacedKey wolfVariantKey = wolf.getVariant().getKey();
 		if (wolf.isTamed()) {
+			// Check if the wolf's variant is null
+			if (wolf.getVariant() == null) {
+				return Tamed_Wolf;
+			}
+
+			// Compare the key to the registry variants
+			if (wolfVariantKey.equals(Registry.WOLF_VARIANT.get(new NamespacedKey("minecraft", "ashen")).getKey())) {
+				return MobNames.Tamed_Ashen_Wolf;
+			}
+			if (wolfVariantKey.equals(Registry.WOLF_VARIANT.get(new NamespacedKey("minecraft", "black")).getKey())) {
+				return MobNames.Tamed_Black_Wolf;
+			}
+			if (wolfVariantKey.equals(Registry.WOLF_VARIANT.get(new NamespacedKey("minecraft", "chestnut")).getKey())) {
+				return MobNames.Tamed_Chestnut_Wolf;
+			}
+						if (wolfVariantKey.equals(Registry.WOLF_VARIANT.get(new NamespacedKey("minecraft", "pale")).getKey())) {
+				return MobNames.Tamed_Pale_Wolf;
+			}
+						if (wolfVariantKey.equals(Registry.WOLF_VARIANT.get(new NamespacedKey("minecraft", "rusty")).getKey())) {
+				return MobNames.Tamed_Rusty_Wolf;
+			}
+						if (wolfVariantKey.equals(Registry.WOLF_VARIANT.get(new NamespacedKey("minecraft", "snowy")).getKey())) {
+				return MobNames.Tamed_Snowy_Wolf;
+			}
+						if (wolfVariantKey.equals(Registry.WOLF_VARIANT.get(new NamespacedKey("minecraft", "spotted")).getKey())) {
+				return MobNames.Tamed_Spotted_Wolf;
+			}
+						if (wolfVariantKey.equals(Registry.WOLF_VARIANT.get(new NamespacedKey("minecraft", "striped")).getKey())) {
+				return MobNames.Tamed_Striped_Wolf;
+			}
+						if (wolfVariantKey.equals(Registry.WOLF_VARIANT.get(new NamespacedKey("minecraft", "woods")).getKey())) {
+				return MobNames.Tamed_Woods_Wolf;
+			}
+			// Default return if no match is found
 			return Tamed_Wolf;
 		}
-		
-		return Wild_Wolf;*/
+		// Check if the wolf's variant is null
+		if (wolf.getVariant() == null) {
+			return Wild_Wolf;
+		}
 
+		// Compare the key to the registry variants
+		if (wolfVariantKey.equals(Registry.WOLF_VARIANT.get(new NamespacedKey("minecraft", "ashen")).getKey())) {
+			return MobNames.Wild_Ashen_Wolf;
+		}
+		if (wolfVariantKey.equals(Registry.WOLF_VARIANT.get(new NamespacedKey("minecraft", "black")).getKey())) {
+			return MobNames.Wild_Black_Wolf;
+		}
+		if (wolfVariantKey.equals(Registry.WOLF_VARIANT.get(new NamespacedKey("minecraft", "chestnut")).getKey())) {
+			return MobNames.Wild_Chestnut_Wolf;
+		}
+					if (wolfVariantKey.equals(Registry.WOLF_VARIANT.get(new NamespacedKey("minecraft", "pale")).getKey())) {
+			return MobNames.Wild_Pale_Wolf;
+		}
+					if (wolfVariantKey.equals(Registry.WOLF_VARIANT.get(new NamespacedKey("minecraft", "rusty")).getKey())) {
+			return MobNames.Wild_Rusty_Wolf;
+		}
+					if (wolfVariantKey.equals(Registry.WOLF_VARIANT.get(new NamespacedKey("minecraft", "snowy")).getKey())) {
+			return MobNames.Wild_Snowy_Wolf;
+		}
+					if (wolfVariantKey.equals(Registry.WOLF_VARIANT.get(new NamespacedKey("minecraft", "spotted")).getKey())) {
+			return MobNames.Wild_Spotted_Wolf;
+		}
+					if (wolfVariantKey.equals(Registry.WOLF_VARIANT.get(new NamespacedKey("minecraft", "striped")).getKey())) {
+			return MobNames.Wild_Striped_Wolf;
+		}
+					if (wolfVariantKey.equals(Registry.WOLF_VARIANT.get(new NamespacedKey("minecraft", "woods")).getKey())) {
+			return MobNames.Wild_Woods_Wolf;
+		}
+		// Default return if no match is found
+		return Wild_Wolf;
 	}
 
 	private static MobNames getZombieVillagerName(ZombieVillager zombieVillager) {
 		if (zombieVillager.getVillagerProfession() == null) {
-			return Zombie_Nitwit_Villager;
-		}
-		
-		if (zombieVillager.getVillagerProfession().equals(Profession.TOOLSMITH)) {
-			return Zombie_Smith_Villager;
-		}
-		if (zombieVillager.getVillagerProfession().equals(Profession.BUTCHER)) {
-			return Zombie_Butcher_Villager;
-		}
-		if (zombieVillager.getVillagerProfession().equals(Profession.FARMER)) {
-			return Zombie_Farmer_Villager;
-		}
-		if (zombieVillager.getVillagerProfession().equals(Profession.LIBRARIAN)) {
-			return Zombie_Librarian_Villager;
-		}
-		if (zombieVillager.getVillagerProfession().equals(Profession.CLERIC)) {
-			return Zombie_Cleric_Villager;
+			return Zombie_Villager;
 		}
 		if (zombieVillager.getVillagerProfession().equals(Profession.ARMORER)) {
 			return Zombie_Armorer_Villager;
 		}
+		if (zombieVillager.getVillagerProfession().equals(Profession.BUTCHER)) {
+			return Zombie_Butcher_Villager;
+		}
 		if (zombieVillager.getVillagerProfession().equals(Profession.CARTOGRAPHER)) {
 			return Zombie_Cartographer_Villager;
+		}
+		if (zombieVillager.getVillagerProfession().equals(Profession.CLERIC)) {
+			return Zombie_Cleric_Villager;
+		}
+		if (zombieVillager.getVillagerProfession().equals(Profession.FARMER)) {
+			return Zombie_Farmer_Villager;
 		}
 		if (zombieVillager.getVillagerProfession().equals(Profession.FISHERMAN)) {
 			return Zombie_Fisherman_Villager;
@@ -789,22 +913,25 @@ public enum MobNames {
 		if (zombieVillager.getVillagerProfession().equals(Profession.LEATHERWORKER)) {
 			return Zombie_Leatherworker_Villager;
 		}
+		if (zombieVillager.getVillagerProfession().equals(Profession.LIBRARIAN)) {
+			return Zombie_Librarian_Villager;
+		}
 		if (zombieVillager.getVillagerProfession().equals(Profession.MASON)) {
 			return Zombie_Mason_Villager;
-		}
-		if (zombieVillager.getVillagerProfession().equals(Profession.SHEPHERD)) {
-			return Zombie_Shepherd_Villager;
-		}
-		if (zombieVillager.getVillagerProfession().equals(Profession.WEAPONSMITH)) {
-			return Zombie_Weaponsmith_Villager;
 		}
 		if (zombieVillager.getVillagerProfession().equals(Profession.NITWIT)) {
 			return Zombie_Nitwit_Villager;
 		}
+		if (zombieVillager.getVillagerProfession().equals(Profession.SHEPHERD)) {
+			return Zombie_Shepherd_Villager;
+		}
+		if (zombieVillager.getVillagerProfession().equals(Profession.TOOLSMITH)) {
+			return Zombie_Toolsmith_Villager;
+		}
+		if (zombieVillager.getVillagerProfession().equals(Profession.WEAPONSMITH)) {
+			return Zombie_Weaponsmith_Villager;
+		}
 		return Zombie_Villager;
-
-			
-	
 	}
 
 
@@ -833,29 +960,28 @@ public enum MobNames {
 		if (villager.getProfession().equals(Profession.FLETCHER)) {
 			return Villager_Fletcher;
 		}
-		if (villager.getProfession().equals(Profession.LIBRARIAN)) {
-			return Villager_Librarian;
-		}
-		if (villager.getProfession().equals(Profession.SHEPHERD)) {
-			return Villager_Shepherd;
-		}
-		if (villager.getProfession().equals(Profession.WEAPONSMITH)) {
-			return Villager_Weaponsmith;
-		}
-		if (villager.getProfession().equals(Profession.NITWIT)) {
-			return Villager_Nitwit;
-		}
 		if (villager.getProfession().equals(Profession.LEATHERWORKER)) {
 			return Villager_Leatherworker;
+		}
+		if (villager.getProfession().equals(Profession.LIBRARIAN)) {
+			return Villager_Librarian;
 		}
 		if (villager.getProfession().equals(Profession.MASON)) {
 			return Villager_Mason;
 		}
+		if (villager.getProfession().equals(Profession.NITWIT)) {
+			return Villager_Nitwit;
+		}
+		if (villager.getProfession().equals(Profession.SHEPHERD)) {
+			return Villager_Shepherd;
+		}
 		if (villager.getProfession().equals(Profession.TOOLSMITH)) {
 			return Villager_Toolsmith;
 		}
+		if (villager.getProfession().equals(Profession.WEAPONSMITH)) {
+			return Villager_Weaponsmith;
+		}
 		return Villager;
-	
 	}
 
 	private static MobNames getFishName(Entity entity) {

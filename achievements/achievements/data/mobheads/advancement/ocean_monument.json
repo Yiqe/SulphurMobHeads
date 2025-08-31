@@ -1,49 +1,37 @@
 {
   "display": {
     "description": {
-      "text": "Obtain all fish heads",
+      "text": "Obtain all ocean monument mob heads",
       "color": "white"
     },
     "title": {
-      "text": "You smell!",
+      "text": "Ocean monument",
       "color": "white"
     },
     "icon": {
-      "item": "tropical_fish",
+      "id": "prismarine",
       "tag": 0
     },
     "frame": "challenge"
   },
   "criteria": {
-    "fish": {
+    "guardian": {
       "trigger": "minecraft:impossible"
     },
-    "tropical_fish": {
-      "trigger": "minecraft:impossible"
-    },
-    "pufferfish": {
-      "trigger": "minecraft:impossible"
-    },
-    "salmon": {
+    "elder_guardian": {
       "trigger": "minecraft:impossible"
     }
   },
   "rewards": {},
   "requirements": [
     [
-      "fish"
+      "guardian"
     ],
     [
-      "tropical_fish"
-    ],
-    [
-      "pufferfish"
-    ],
-    [
-      "salmon"
+      "elder_guardian"
     ]
   ],
-  "filename": 19,
+  "filename": 15,
   "parent-count": 3,
   "parent-type": "parent",
   "parent": "mobheads:firstmobhead"
