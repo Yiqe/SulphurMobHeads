@@ -267,6 +267,45 @@ ListOfMobs:
     textureCode: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTg3MDM1ZjUzNTIzMzRjMmNiYTZhYzRjNjVjMmI5MDU5NzM5ZDZkMGU4MzljMWRkOThkNzVkMmU3Nzk1Nzg0NyJ9fX0=
     advancements:
       - "mobheads:firstmobhead first_mob_head"
+  Nautilus:
+    dropChance: DEFAULT
+    lootingBonus: DEFAULT
+    dropOnChargedCreeperDeath: true
+    broadcastMessage: true
+    displayName: "&eNautilus Head"
+    random_uuid: c9f5e430-7723-4d15-af31-be64ca9d8023
+    textureCode: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2JiMzQwZGQzMzAyNjE1MzQ4ZGU1MTYyZmUxNjcwYjljNWM5YzYxNmNkOTJkMmRlOWQ4Mzk4Y2IzM2U4NDJhZSJ9fX0=
+    advancements:
+      - "mobheads:firstmobhead first_mob_head"
+      - "mobheads:thelegend27 nautilus"
+      - "mobheads:watermobs nautilus"
+      - "mobheads:nautilus nautilus"
+  Temperate_Zombie_Nautilus:
+    dropChance: DEFAULT
+    lootingBonus: DEFAULT
+    dropOnChargedCreeperDeath: true
+    broadcastMessage: true
+    displayName: "&eTemperate Zombie Nautilus Head"
+    random_uuid: da061541-8834-4e26-b042-cf75db0e9134
+    textureCode: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmQ5YTkzMzM3NmRhNDRjMzM5MTMwN2NiOWY0Y2YwM2YxNmYzYTU0ZjQ5NWZkNWExMWJhZDhhMzczZjlkNTcyMCJ9fX0=
+    advancements:
+      - "mobheads:firstmobhead first_mob_head"
+      - "mobheads:thelegend27 temperate_zombie_nautilus"
+      - "mobheads:watermobs temperate_zombie_nautilus"
+      - "mobheads:nautilus temperate_zombie_nautilus"
+  Warm_Zombie_Nautilus:
+    dropChance: DEFAULT
+    lootingBonus: DEFAULT
+    dropOnChargedCreeperDeath: true
+    broadcastMessage: true
+    displayName: "&eWarm Zombie Nautilus Head"
+    random_uuid: eb172652-9945-4f37-c153-d086ec1f0245
+    textureCode: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDUxNmUxOGY0MDBiOGM0ODE5MGIzNDM4YTc1ZmVlZmRhNDUzNjdmMGFlNWQ0ZTQ5NzMyYzQxNzI1MTY1MGVjZiJ9fX0=
+    advancements:
+      - "mobheads:firstmobhead first_mob_head"
+      - "mobheads:thelegend27 warm_zombie_nautilus"
+      - "mobheads:watermobs warm_zombie_nautilus"
+      - "mobheads:nautilus warm_zombie_nautilus"
   Glow_Squid:
     dropChance: DEFAULT
     lootingBonus: DEFAULT
@@ -361,19 +400,25 @@ ListOfMobs:
     lootingBonus: DEFAULT
     dropOnChargedCreeperDeath: true
     broadcastMessage: true
-    skullList:
-      GoatHead1:
-        displayName: "&eGoat Head"
-        random_uuid: 078a9627-18e4-4794-a241-2d477462350
-        textureCode: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDU3YTBkNTM4ZmEwOGE3YWZmZTMxMjkwMzQ2ODg2MTcyMGY5ZmEzNGU4NmQ0NGI4OWRjZWM1NjM5MjY1ZjAzIn19fQ==
-        advancements:
-          - "mobheads:firstmobhead first_mob_head"
-      GoatHead2:
-        displayName: "&eScreaming Goat Head"
-        random_uuid: 078a9627-18e4-4794-a241-2d477462351
-        textureCode: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjVjNzM0OWM3YjUzNDQzN2I2YmM5NTk0YzdlZDAwZmU1YjZjMWVjMDY0NmRjNGI4OTg0ZjM0ZWI0MTAzNzU4NCJ9fX0=
-        advancements:
-          - "mobheads:firstmobhead first_mob_head"
+    displayName: "&eGoat Head"
+    random_uuid: 078a9627-18e4-4794-a241-2d477462350
+    textureCode: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDU3YTBkNTM4ZmEwOGE3YWZmZTMxMjkwMzQ2ODg2MTcyMGY5ZmEzNGU4NmQ0NGI4OWRjZWM1NjM5MjY1ZjAzIn19fQ==
+    advancements:
+      - "mobheads:firstmobhead first_mob_head"
+      - "mobheads:thelegend27 goat"
+      - "mobheads:goat goat"
+  Screaming_Goat:
+    dropChance: DEFAULT
+    lootingBonus: DEFAULT
+    dropOnChargedCreeperDeath: true
+    broadcastMessage: true
+    displayName: "&eScreaming Goat Head"
+    random_uuid: 078a9627-18e4-4794-a241-2d477462351
+    textureCode: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjVjNzM0OWM3YjUzNDQzN2I2YmM5NTk0YzdlZDAwZmU1YjZjMWVjMDY0NmRjNGI4OTg0ZjM0ZWI0MTAzNzU4NCJ9fX0=
+    advancements:
+      - "mobheads:firstmobhead first_mob_head"
+      - "mobheads:thelegend27 screaming_goat"
+      - "mobheads:goat screaming_goat"
   Bat:
     dropChance: DEFAULT
     lootingBonus: DEFAULT
@@ -395,6 +440,18 @@ ListOfMobs:
     textureCode: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmE0Yzk1YmZhMGI2MTcyMjI1NTM4OTE0MWI1MDVjZjFhMzhiYWQ5YjBlZjU0M2RlNjE5ZjBjYzkyMjFlZDk3NCJ9fX0=
     advancements:
       - "mobheads:firstmobhead first_mob_head"
+  Camel_Husk:
+    dropChance: DEFAULT
+    lootingBonus: DEFAULT
+    dropOnChargedCreeperDeath: true
+    broadcastMessage: true
+    displayName: "&eCamel Husk Head"
+    random_uuid: b8e4d32f-6612-4c04-9e20-ad53b98c7f12
+    textureCode: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2JkN2E5MmE2ZjY3Yjc1MDBkMTZjNGUxMmYyODA1OGVjMjg1OTMxMTU1NmJhMDNiZTJkMWY1ODExNzBmMmRiNiJ9fX0=
+    advancements:
+      - "mobheads:firstmobhead first_mob_head"
+      - "mobheads:thelegend27 camel_husk"
+      - "mobheads:desert camel_husk"
   Sniffer:
     dropChance: DEFAULT
     lootingBonus: DEFAULT
@@ -970,7 +1027,7 @@ ListOfMobs:
       - "mobheads:firstmobhead first_mob_head"
       - "mobheads:thelegend27 mooshroom"
   Mule:
-    dropChance: 0DEFAULT
+    dropChance: DEFAULT
     lootingBonus: DEFAULT
     dropOnChargedCreeperDeath: false
     broadcastMessage: false
@@ -1489,6 +1546,19 @@ ListOfMobs:
     advancements:
       - "mobheads:firstmobhead first_mob_head"
       - "mobheads:thelegend27 snow_golem"
+  Derpy_Snow_Golem:
+    dropChance: 1%
+    lootingBonus: 0.35%
+    dropOnChargedCreeperDeath: true
+    broadcastMessage: true
+    displayName: "&eDerpy Snow Golem Head"
+    random_uuid: f8184dd2-279c-4e04-8db5-177b63104adc
+    textureCode: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWZkZmQxZjc1MzhjMDQwMjU4YmU3YTkxNDQ2ZGE4OWVkODQ1Y2M1ZWY3MjhlYjVlNjkwNTQzMzc4ZmNmNCJ9fX0=
+    advancements:
+      - "mobheads:firstmobhead first_mob_head"
+      - "mobheads:thelegend27 derpy_snow_golem"
+      - "mobheads:golem derpy_snow_golem"
+      - "mobheads:cold_biome derpy_snow_golem"
   Spider:
     dropChance: DEFAULT
     lootingBonus: DEFAULT
@@ -1824,7 +1894,19 @@ ListOfMobs:
     advancements:
       - "mobheads:firstmobhead first_mob_head"
       - "mobheads:thelegend27 witch"
-   
+  Parched:
+    dropChance: DEFAULT
+    lootingBonus: DEFAULT
+    dropOnChargedCreeperDeath: true
+    broadcastMessage: true
+    displayName: "&eParched Head"
+    random_uuid: a7f3c21e-5501-4b93-8d1f-9c42a87b6e01
+    textureCode: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjRhZWNlZmY1ZjI2ZGQ4NDEzYzVjMDM1NDdjMjM0YWMwMzEwOGQxODdhZjBiOWNkODM0YThjZTEyNTk4NTkxYyJ9fX0=
+    advancements:
+      - "mobheads:firstmobhead first_mob_head"
+      - "mobheads:thelegend27 parched"
+      - "mobheads:desert parched"
+
   ## NEW WOLF TYPES
   Ashen_Wolf:
     dropChance: DEFAULT
@@ -1974,7 +2056,7 @@ ListOfMobs:
       - "mobheads:firstmobhead first_mob_head"
       - "mobheads:thelegend27 piglin"
       - "mobheads:nether_dimension piglin"
-  Piglin_brute:
+  Piglin_Brute:
     dropChance: DEFAULT
     lootingBonus: DEFAULT
     dropOnChargedCreeperDeath: false
@@ -2116,17 +2198,17 @@ ListOfMobs:
     advancements:
       - "mobheads:firstmobhead first_mob_head"
       - "mobheads:thelegend27 zombie_nitwit_villager"
-  Zombie_Smith_Villager:
+  Zombie_Toolsmith_Villager:
     dropChance: DEFAULT
     lootingBonus: DEFAULT
     dropOnChargedCreeperDeath: false
     broadcastMessage: false
-    displayName: "&eZombie Smith Villager Head"
+    displayName: "&eZombie Toolsmith Villager Head"
     random_uuid: f061c450-161c-4a7c-bdf7-2a70d42892f6
     textureCode: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTE2MTU1ZmNmMzY2Y2Y0ZTA2Y2U1ZGZmYzQ4Y2E1NGU4ZWE0OGRmZTUyNTM1OGI2MTJkYzQ0ZmQ0MzIifX19
     advancements:
       - "mobheads:firstmobhead first_mob_head"
-      - "mobheads:thelegend27 zombie_smith_villager"
+      - "mobheads:thelegend27 zombie_toolsmith_villager"
   Wandering_Trader:
     dropChance: DEFAULT
     lootingBonus: DEFAULT
@@ -2442,17 +2524,6 @@ ListOfMobs:
   ###################################
   # 9x Missing Zombie Villager / 1x Wrong texture
   ###################################
-  Zombie_Nitwit_Villager: #wrong texture
-    dropChance: DEFAULT
-    lootingBonus: DEFAULT
-    dropOnChargedCreeperDeath: false
-    broadcastMessage: false
-    displayName: "&eZombie Nitwit Villager Head"
-    random_uuid: 614cb8ea-bb85-4e0a-96fb-10083273d06a
-    textureCode: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGEyN2U0MjBmNDRmOWJiMDZjN2IzNjg0MDJiMjJhZjZkYzU3YmY5ZThjYTM0NzU4NDBmNmY3NWUyMTc4MDljMSJ9fX0=
-    advancements:
-      - "mobheads:firstmobhead first_mob_head"
-      - "mobheads:thelegend27 zombie_nitwit_villager"
   Zombie_Villager:
     dropChance: DEFAULT
     lootingBonus: DEFAULT

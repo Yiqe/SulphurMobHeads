@@ -1,0 +1,58 @@
+{
+  "display": {
+    "description": {
+      "text": "Obtain all common night mob heads",
+      "color": "white"
+    },
+    "title": {
+      "text": "Things That Go Bump",
+      "color": "dark_purple"
+    },
+    "icon": {
+      "id": "rotten_flesh"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "zombie": {
+      "trigger": "minecraft:impossible"
+    },
+    "skeleton": {
+      "trigger": "minecraft:impossible"
+    },
+    "creeper": {
+      "trigger": "minecraft:impossible"
+    },
+    "charged_creeper": {
+      "trigger": "minecraft:impossible"
+    },
+    "phantom": {
+      "trigger": "minecraft:impossible"
+    },
+    "bat": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {},
+  "requirements": [
+    [
+      "zombie"
+    ],
+    [
+      "skeleton"
+    ],
+    [
+      "creeper"
+    ],
+    [
+      "charged_creeper"
+    ],
+    [
+      "phantom"
+    ],
+    [
+      "bat"
+    ]
+  ],
+  "parent": "mobheads:firstmobhead"
+}

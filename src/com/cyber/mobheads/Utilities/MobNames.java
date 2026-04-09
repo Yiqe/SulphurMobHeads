@@ -1,5 +1,6 @@
 package com.cyber.mobheads.Utilities;
 
+import org.bukkit.Bukkit;
 import org.bukkit.Material;
 import org.bukkit.entity.*;
 import org.bukkit.entity.Villager.Profession;
@@ -250,6 +251,15 @@ public enum MobNames {
 	Oxidized_Copper_Golem,
 	Weathered_Copper_Golem,
 
+	//nautilus types
+	Nautilus,
+	Temperate_Zombie_Nautilus,
+	Warm_Zombie_Nautilus,
+
+	//1.21.11 new mobs
+	Parched,
+	Camel_Husk,
+
 	//These are the invalid cats. Still have to load them:
 	Black_Cat,
 	Ginger_Cat,
@@ -289,12 +299,14 @@ public enum MobNames {
 				return Ocelot;
 			case CAMEL:
 				return Camel;
+			case CAMEL_HUSK:
+				return Camel_Husk;
 			case CAVE_SPIDER:
 				return Cave_Spider;
 			case CHICKEN:
 				return getChickenName((Chicken) entity);
 			case COPPER_GOLEM:
-				return getCopperGolemName((CopperGolem) entity);
+				return getCopperGolemName(entity);
 			case COW:
 				return getCowName((Cow) entity);
 			case CREAKING:
@@ -375,6 +387,12 @@ public enum MobNames {
 				return Spider;
 			case SQUID:
 				return Squid;
+			case NAUTILUS:
+				return Nautilus;
+			case ZOMBIE_NAUTILUS:
+				return getZombieNautilusName((ZombieNautilus) entity);
+			case PARCHED:
+				return Parched;
 			case STRAY:
 				return Stray;
 			case TURTLE:
@@ -593,8 +611,7 @@ public enum MobNames {
 
 	private static MobNames getAxolotlName(Axolotl axolotl) {
 		if (axolotl.getVariant() == null) {
-                System.out.println("Warning: Axolotl variant is null!");
-                return null;
+			return null;
 		}
 		switch (axolotl.getVariant()) {
 			case BLUE:
@@ -608,7 +625,6 @@ public enum MobNames {
 			case WILD:
 				return Wild_Axolotl;
 		}
-        System.out.println("Warning: Unrecognized Axolotl variant: " + axolotl.getVariant());
 		return null;
 	}
 
@@ -648,21 +664,32 @@ public enum MobNames {
 		return Snow_Golem;
 	}
 
-	private static MobNames getCopperGolemName(CopperGolem coppergolem) {
-		if (coppergolem.getWeatherState() == null) {
-                return Copper_Golem;
-		}
-		switch (coppergolem.getWeatherState()) {
-			case EXPOSED:
-				return Exposed_Copper_Golem;
-			case OXIDIZED:
-				return Oxidized_Copper_Golem;
-			case WEATHERED:
-				return Weathered_Copper_Golem;
-			case UNAFFECTED:
+	private static MobNames getCopperGolemName(Entity entity) {
+		try {
+			// Paper API: getWeatheringState()
+			Object state = entity.getClass().getMethod("getWeatheringState").invoke(entity);
+			switch (state.toString()) {
+				case "EXPOSED":   return Exposed_Copper_Golem;
+				case "WEATHERED": return Weathered_Copper_Golem;
+				case "OXIDIZED":  return Oxidized_Copper_Golem;
+				default:          return Copper_Golem;
+			}
+		} catch (NoSuchMethodException e) {
+			try {
+				// Spigot API fallback: getWeatherState()
+				Object state = entity.getClass().getMethod("getWeatherState").invoke(entity);
+				switch (state.toString()) {
+					case "EXPOSED":   return Exposed_Copper_Golem;
+					case "WEATHERED": return Weathered_Copper_Golem;
+					case "OXIDIZED":  return Oxidized_Copper_Golem;
+					default:          return Copper_Golem;
+				}
+			} catch (Exception ex) {
 				return Copper_Golem;
+			}
+		} catch (Exception e) {
+			return Copper_Golem;
 		}
-		return Copper_Golem;
 	}
 
 	private static MobNames getHorseName(Horse horse) {
@@ -834,13 +861,11 @@ public enum MobNames {
 	}
 
 	private static MobNames getWolfName(Wolf wolf) {
-		// Get the NamespacedKey of the wolf's variant
-		final NamespacedKey wolfVariantKey = wolf.getVariant().getKey();
 		if (wolf.isTamed()) {
-			// Check if the wolf's variant is null
 			if (wolf.getVariant() == null) {
 				return Tamed_Wolf;
 			}
+			final NamespacedKey wolfVariantKey = wolf.getVariant().getKey();
 
 			// Compare the key to the registry variants
 			if (wolfVariantKey.equals(Registry.WOLF_VARIANT.get(new NamespacedKey("minecraft", "ashen")).getKey())) {
@@ -873,10 +898,10 @@ public enum MobNames {
 			// Default return if no match is found
 			return Tamed_Wolf;
 		}
-		// Check if the wolf's variant is null
 		if (wolf.getVariant() == null) {
 			return Wild_Wolf;
 		}
+		final NamespacedKey wolfVariantKey = wolf.getVariant().getKey();
 
 		// Compare the key to the registry variants
 		if (wolfVariantKey.equals(Registry.WOLF_VARIANT.get(new NamespacedKey("minecraft", "ashen")).getKey())) {
@@ -1007,6 +1032,19 @@ public enum MobNames {
 			return Villager_Weaponsmith;
 		}
 		return Villager;
+	}
+
+	private static MobNames getZombieNautilusName(ZombieNautilus zombieNautilus) {
+		if (zombieNautilus.getVariant() == null) {
+			return Temperate_Zombie_Nautilus;
+		}
+		if (zombieNautilus.getVariant() == ZombieNautilus.Variant.TEMPERATE) {
+			return Temperate_Zombie_Nautilus;
+		}
+		if (zombieNautilus.getVariant() == ZombieNautilus.Variant.WARM) {
+			return Warm_Zombie_Nautilus;
+		}
+		return Temperate_Zombie_Nautilus;
 	}
 
 	private static MobNames getFishName(Entity entity) {

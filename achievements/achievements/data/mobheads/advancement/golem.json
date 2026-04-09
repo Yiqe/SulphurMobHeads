@@ -9,8 +9,7 @@
       "color":"gold"
     },
     "icon":{
-      "id":"carved_pumpkin",
-      "tag":0
+      "id":"carved_pumpkin"
     },
     "frame":"challenge"
   },
@@ -22,6 +21,9 @@
       "trigger":"minecraft:impossible"
     },
     "copper_golem":{
+      "trigger":"minecraft:impossible"
+    },
+    "derpy_snow_golem":{
       "trigger":"minecraft:impossible"
     }
   },
@@ -37,10 +39,10 @@
     ],
     [
       "copper_golem"
+    ],
+    [
+      "derpy_snow_golem"
     ]
   ],
-  "filename":35,
-  "parent-count":3,
-  "parent-type":"parent",
   "parent":"mobheads:firstmobhead"
 }

@@ -9,8 +9,7 @@
          "color":"white"
       },
       "icon":{  
-         "id":"trident",
-         "tag":0
+         "id":"trident"
       },
       "frame":"challenge"
    },
@@ -107,7 +106,16 @@
       },
       "tropical_fish_13": {
         "trigger": "minecraft:impossible"
-    }
+      },
+      "nautilus": {
+        "trigger": "minecraft:impossible"
+      },
+      "temperate_zombie_nautilus": {
+        "trigger": "minecraft:impossible"
+      },
+      "warm_zombie_nautilus": {
+        "trigger": "minecraft:impossible"
+      }
   },
    "rewards":{  
 
@@ -209,12 +217,18 @@
       [
          "tropical_fish_13"
       ],
-      [  
+      [
          "Lucy_Axolotl"
+      ],
+      [
+         "nautilus"
+      ],
+      [
+         "temperate_zombie_nautilus"
+      ],
+      [
+         "warm_zombie_nautilus"
       ]
    ],
-   "filename":9,
-   "parent-count":3,
-   "parent-type":"parent",
    "parent":"mobheads:firstmobhead"
 }

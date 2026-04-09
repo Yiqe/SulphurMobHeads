@@ -9,8 +9,7 @@
       "color": "white"
     },
     "icon": {
-      "id": "dragon_head",
-      "tag": 0
+      "id": "dragon_head"
     },
     "frame": "challenge"
   },
@@ -567,7 +566,7 @@
     "ravager": {
       "trigger": "minecraft:impossible"
     },
-    "panda_agressive": {
+    "panda_aggressive": {
       "trigger": "minecraft:impossible"
     },
     "panda_brown": {
@@ -689,6 +688,27 @@
     },
     "oxidized_copper_golem":{
       "trigger":"minecraft:impossible"
+    },
+    "wither_skeleton": {
+      "trigger": "minecraft:impossible"
+    },
+    "derpy_snow_golem": {
+      "trigger": "minecraft:impossible"
+    },
+    "parched": {
+      "trigger": "minecraft:impossible"
+    },
+    "camel_husk": {
+      "trigger": "minecraft:impossible"
+    },
+    "nautilus": {
+      "trigger": "minecraft:impossible"
+    },
+    "temperate_zombie_nautilus": {
+      "trigger": "minecraft:impossible"
+    },
+    "warm_zombie_nautilus": {
+      "trigger": "minecraft:impossible"
     }
   },
   "rewards": {
@@ -1190,7 +1210,7 @@
       "ravager"
     ],
     [
-      "panda_agressive"
+      "panda_aggressive"
     ],
     [
       "panda_brown"
@@ -1371,6 +1391,27 @@
     ],
     [
       "oxidized_copper_golem"
+    ],
+    [
+      "wither_skeleton"
+    ],
+    [
+      "derpy_snow_golem"
+    ],
+    [
+      "parched"
+    ],
+    [
+      "camel_husk"
+    ],
+    [
+      "nautilus"
+    ],
+    [
+      "temperate_zombie_nautilus"
+    ],
+    [
+      "warm_zombie_nautilus"
     ]
   ],
   "parent": "mobheads:root"
