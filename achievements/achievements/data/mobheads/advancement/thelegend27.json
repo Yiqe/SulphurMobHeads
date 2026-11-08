@@ -1415,6 +1415,9 @@
     ],
     [
       "warm_zombie_nautilus"
+    ],
+    [
+      "sulfur_cube"
     ]
   ],
   "parent": "mobheads:root"
